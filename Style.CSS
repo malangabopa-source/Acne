@@ -1,0 +1,129 @@
+body {
+    background-color: #0d5a64;
+    color: ghostwhite;
+    font-family: Arial, sans-serif;
+    margin-left: 150px;
+    margin-right: 150px;
+}
+/* ===== HEADER ===== */
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+/* ===== NAVIGATION BAR ===== */
+.topnav {
+    background-color: #05552f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.topnav a {
+    color: #f2f2f2;
+    padding: 14px 20px;
+    text-decoration: none;
+    font-size: 17px;
+    text-align: center;
+    margin: 2px;
+}
+.topnav a:hover {
+  background-color: #2f855a;
+  color: white;
+}
+.topnav a.active {
+    background-color: #04AA6D;
+    color: white;
+}
+/* ===== SECTION HEADINGS ===== */
+section {
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 10px;
+}
+/* ===== HERO SECTION ===== */
+.hero {
+    padding: 20px;
+}
+.hero img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+/* ===== PRODUCTS SECTION ===== */
+.products {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+}
+.card {
+  width: 250px;
+  border: 1px solid rgba(255,255,255,0.2);
+  padding: 15px;
+  text-align: center;
+  border-radius: 12px;
+
+  background: rgba(255, 255, 255, 0.1); /* soft transparent */
+  backdrop-filter: blur(5px);
+  color: white;
+}
+}
+.card img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+/* ===== PROMO VIDEOS ===== */
+section iframe, .tiktok-embed {
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+    max-width: 100%;
+}
+/* ===== LISTS ===== */
+ul, ol {
+    text-align: left;
+    display: inline-block;
+}
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #05552f;
+    color: white;
+}
+/* ===== RESPONSIVE ADJUSTMENTS ===== */
+@media screen and (max-width: 768px) {
+    body {
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+    .card {
+        width: 90%;
+    }
+    .topnav {
+        flex-direction: column;
+    }
+}
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 10px;
+}
+
+.social-links a {
+  text-decoration: none;
+  color: white;
+  background-color: #05552f;
+  padding: 10px 15px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.social-links a:hover {
+  background-color: #2f855a;
+}
